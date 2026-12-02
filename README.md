@@ -1,20 +1,10 @@
 # CineScope - Movie Discovery App
 
-A movie discovery app powered by the TMDB API. Browse what's trending this week,
-search any title, open full details with the top cast, and keep a favorites list
-that persists between visits.
+A movie discovery app on the TMDB API. Browse what is trending, search any title, open full details with the cast, and keep favorites, a watchlist and a watched list.
 
 **Live demo:** https://malakmo7amed309.github.io/movie-app/
 
-## Screenshots
-
-| Home | Browse |
-| --- | --- |
-| ![Home](docs/screenshot-home.png) | ![Browse](docs/screenshot-browse.png) |
-
-| Movie details | Mobile |
-| --- | --- |
-| ![Details](docs/screenshot-details.png) | ![Mobile](docs/screenshot-mobile.png) |
+![Screenshot](docs/screenshot.png)
 
 ## Features
 
@@ -57,9 +47,3 @@ npm run preview
 
 See [docs/how-it-works.md](docs/how-it-works.md) for a walkthrough of the code
 and the concepts behind it.
-
-## Author
-
-Malak Mohamed - [GitHub](https://github.com/malakmo7amed309)
-
-This product uses the TMDB API but is not endorsed or certified by TMDB.
